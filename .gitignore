@@ -1,0 +1,24 @@
+# Environments
+.env
+.venv
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Uploads
+uploads/
+
+# Node / Build
+node_modules/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Misc
+*.log
